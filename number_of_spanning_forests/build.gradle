@@ -1,43 +1,28 @@
 plugins {
-    id 'java'
+       id 'java'
 }
-
 
 group = ''
 version = ''
 
-
 java {
-    sourceCompatibility = JavaVersion.VERSION_17
-    targetCompatibility = JavaVersion.VERSION_17
+       sourceCompatibility = JavaVersion.VERSION_17
+       targetCompatibility = JavaVersion.VERSION_17
 }
-
 
 repositories {
-    mavenLocal()
-    mavenCentral()
-    maven {
-        url = uri("https://maven.pkg.github.com/Terross/wise-task-library")
-        credentials {
-            username = providers.gradleProperty("githubUsername")
-                    .orElse(providers.environmentVariable("GITHUB_USERNAME"))
-                    .get()
-            password = providers.gradleProperty("githubPassword")
-                    .orElse(providers.environmentVariable("GITHUB_TOKEN"))
-                    .get()
-        }
-    }
+       mavenLocal()
+       mavenCentral()
+       maven { url 'https://jitpack.io' }
 }
-
 
 dependencies {
-    testImplementation 'org.assertj:assertj-core:3.24.2'
-    testImplementation platform('org.junit:junit-bom:5.10.0')
-    testImplementation 'org.junit.jupiter:junit-jupiter'
-    implementation 'ru.leti:wise-task-library:1.0.7'
+       testImplementation 'org.assertj:assertj-core:3.24.2'
+       testImplementation platform('org.junit:junit-bom:5.10.0')
+       testImplementation 'org.junit.jupiter:junit-jupiter'
+       implementation 'com.github.wisetask:wise-task-library:1.0.10'
 }
 
-
 test {
-    useJUnitPlatform()
+       useJUnitPlatform()
 }
