@@ -1,0 +1,18 @@
+{
+  "edgeCount": 0,
+  "edgeList": [],
+  "id": "ba4ef771-d7bb-482f-aecf-5a74a4721daa",
+  "isDirect": false,
+  "isNamed": false,
+  "vertexCount": 1,
+  "vertexList": [
+    {
+      "color": "GRAY",
+      "id": 1,
+      "label": "1",
+      "weight": 0,
+      "xCoordinate": 300,
+      "yCoordinate": 240
+    }
+  ]
+}
