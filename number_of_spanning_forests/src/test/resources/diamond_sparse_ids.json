@@ -1,0 +1,78 @@
+{
+  "edgeCount": 5,
+  "edgeList": [
+    {
+      "color": "GRAY",
+      "label": "",
+      "source": 92,
+      "target": 501,
+      "weight": 0
+    },
+    {
+      "color": "GRAY",
+      "label": "",
+      "source": 501,
+      "target": 14,
+      "weight": 0
+    },
+    {
+      "color": "GRAY",
+      "label": "",
+      "source": 14,
+      "target": 92,
+      "weight": 0
+    },
+    {
+      "color": "GRAY",
+      "label": "",
+      "source": 501,
+      "target": 217,
+      "weight": 0
+    },
+    {
+      "color": "GRAY",
+      "label": "",
+      "source": 217,
+      "target": 14,
+      "weight": 0
+    }
+  ],
+  "id": "9f6a68b3-80b0-4552-81e4-4d838e7d4b35",
+  "isDirect": false,
+  "isNamed": false,
+  "vertexCount": 4,
+  "vertexList": [
+    {
+      "color": "GRAY",
+      "id": 92,
+      "label": "92",
+      "weight": 0,
+      "xCoordinate": 170,
+      "yCoordinate": 230
+    },
+    {
+      "color": "GRAY",
+      "id": 501,
+      "label": "501",
+      "weight": 0,
+      "xCoordinate": 330,
+      "yCoordinate": 140
+    },
+    {
+      "color": "GRAY",
+      "id": 14,
+      "label": "14",
+      "weight": 0,
+      "xCoordinate": 330,
+      "yCoordinate": 320
+    },
+    {
+      "color": "GRAY",
+      "id": 217,
+      "label": "217",
+      "weight": 0,
+      "xCoordinate": 490,
+      "yCoordinate": 230
+    }
+  ]
+}
